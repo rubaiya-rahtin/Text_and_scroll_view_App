@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:id="@+id/main"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="wrap_content"
+        android:layout_height="250dp"
+        android:layout_gravity="center"
+        android:layout_margin="30dp"
+        android:src="@drawable/rubaiya" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="172dp"
+        android:layout_margin="10dp">
+
+        <TextView
+            android:id="@+id/textView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="Hello! Welcome to our app. This is an example of a text inside a ScrollView. You can add as much content as you like here, and it will scroll when it exceeds the available height.Hello! Welcome to our app. This is an example of a text inside a ScrollView. You can add as much content as you like here, and it will scroll when it exceeds the available height.Hello! Welcome to our app. This is an example of a text inside a ScrollView. You can add as much content as you like here, and it will scroll when it exceeds the available height.Hello! Welcome to our app. This is an example of a text inside a ScrollView. You can add as much content as you like here, and it will scroll when it exceeds the available height.Hello! Welcome to our app. This is an example of a text inside a ScrollView. You can add as much content as you like here, and it will scroll when it exceeds the available height.Hello! Welcome to our app. This is an example of a text inside a ScrollView. You can add as much content as you like here, and it will scroll when it exceeds the available height.Hello! Welcome to our app. This is an example of a text inside a ScrollView. You can add as much content as you like here, and it will scroll when it exceeds the available height.Hello! Welcome to our app. This is an example of a text inside a ScrollView. You can add as much content as you like here, and it will scroll when it exceeds the available height.Hello! Welcome to our app. This is an example of a text inside a ScrollView. You can add as much content as you like here, and it will scroll when it exceeds the available height.Hello! Welcome to our app. This is an example of a text inside a ScrollView. You can add as much content as you like here, and it will scroll when it exceeds the available height."
+            android:textSize="15sp" />
+    </ScrollView>
+
+    <ImageView
+        android:id="@+id/imageView1"
+        android:layout_width="wrap_content"
+        android:layout_height="306dp"
+        android:layout_gravity="center"
+        android:layout_margin="30dp"
+        android:src="@drawable/rubaiya" />
+
+</LinearLayout>
